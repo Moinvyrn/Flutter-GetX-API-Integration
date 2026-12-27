@@ -2,11 +2,11 @@
 
 A Flutter starter showing how to structure REST API calls with GetX in an MVVM layout: a network layer with typed exceptions, repositories, view models, named routes, token persistence and translations. The sample flow is a login against the public [reqres.in](https://reqres.in) API.
 
-![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-3.5+-0175C2?logo=dart&logoColor=white)
-![GetX](https://img.shields.io/badge/GetX-4.6-8A2BE2)
-![Platforms](https://img.shields.io/badge/platform-Android%20%7C%20iOS-lightgrey)
-![License](https://img.shields.io/badge/license-MIT-green)
+![Flutter](.github/badges/flutter-3-x.svg)
+![Dart](.github/badges/dart-3-5.svg)
+![GetX](.github/badges/getx-4-6.svg)
+![Platforms](.github/badges/platform-android-ios.svg)
+![License](.github/badges/license-mit.svg)
 
 ## Features
 
