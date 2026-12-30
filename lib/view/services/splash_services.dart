@@ -8,7 +8,9 @@ class SplashServices {
   void isLogin() {
     userPreferences.getUser().then(
       (value) {
-        if (value.token!.isEmpty || value.token.toString() == 'null') {
+        if (value.token == null ||
+            value.token!.isEmpty ||
+            value.token == 'null') {
           Timer(
             const Duration(seconds: 3),
             () => Get.toNamed(RoutesName.loginView),
